@@ -193,20 +193,20 @@ Answer:
 * CSS3
 * JavaScript
 
-## 🤖 AI / ML
+##  AI / ML
 
 * OpenAI Whisper
 * Sarvam AI
 * Mistral AI
 * Hugging Face Embeddings
 
-## 🔍 RAG & Vector Database
+##  RAG & Vector Database
 
 * LangChain
 * ChromaDB
 * Retrieval-Augmented Generation (RAG)
 
-## 🎵 Audio / Video Processing
+##  Audio / Video Processing
 
 * FFmpeg
 * yt-dlp
@@ -492,6 +492,6 @@ https://github.com/gayatri212206
 
 ---
 
-# 📜 License
+#  License
 
 This project is created for **educational and project-development purposes**.
